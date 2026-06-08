@@ -1,3 +1,11 @@
+# AeroFIX: High-Throughput FIX Protocol Engine & Smart Order Router (SOR)
+
+A front-office electronic trading infrastructure framework written in Python. The platform decodes low-latency institutional FIX (Financial Information eXchange) Protocol wire messages, maintains an internal state machine for real-time order lifecycle tracking, and implements a Smart Order Router (SOR) to sweep fragmented liquidity pools (Dark Pools, Lit Exchanges, and Wholesale Market Makers) to capture optimal blended Volume-Weighted Average Price (VWAP) execution.
+
+## 🏗️ Architectural Infrastructure
+
+The framework intercepts institutional order payloads, deserializes the tag-value bytes, and routes split tranches based on a strict price-time priority matrix:
+
 ```mermaid
 graph TD
     classDef wire fill:#eceff1,stroke:#607d8b,stroke-width:2px;
